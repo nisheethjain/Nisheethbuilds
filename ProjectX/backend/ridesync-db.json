@@ -1,0 +1,275 @@
+{
+  "groups": {
+    "2TC2LQ": {
+      "code": "2TC2LQ",
+      "name": "Alpha1",
+      "hostId": "9H5GmVCjJNxN_C6gAAAB",
+      "createdTime": 1779615209705
+    },
+    "RCB7Y8": {
+      "code": "RCB7Y8",
+      "name": "beta1",
+      "hostId": "_A-73kpmNkKJkXZMAAAJ",
+      "createdTime": 1779615439398
+    },
+    "HZCCNK": {
+      "code": "HZCCNK",
+      "name": "GroupTest3",
+      "hostId": "3x8AxbzBuQvprLRiAAAf",
+      "createdTime": 1779617233263
+    }
+  },
+  "trips": {},
+  "bikers": {
+    "9H5GmVCjJNxN_C6gAAAB": {
+      "id": "9H5GmVCjJNxN_C6gAAAB",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615209732,
+      "isHost": true,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "s3HEWX87m2105k3KAAAD": {
+      "id": "s3HEWX87m2105k3KAAAD",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615230894,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "yWjHi5RNuOwn6jyVAAAF": {
+      "id": "yWjHi5RNuOwn6jyVAAAF",
+      "name": "Shreyasi",
+      "phone": "9830635582",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615339930,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": true
+    },
+    "BMfIszH7Cuw6s9vDAAAH": {
+      "id": "BMfIszH7Cuw6s9vDAAAH",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615408450,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "_A-73kpmNkKJkXZMAAAJ": {
+      "id": "_A-73kpmNkKJkXZMAAAJ",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615439410,
+      "isHost": true,
+      "groupCode": "RCB7Y8",
+      "online": false
+    },
+    "JHqvDhrfW_05Q35CAAAL": {
+      "id": "JHqvDhrfW_05Q35CAAAL",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615469727,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "YAuI1AvYBthze1QzAAAN": {
+      "id": "YAuI1AvYBthze1QzAAAN",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615478860,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "UjamNMArFMAo0x2iAAAP": {
+      "id": "UjamNMArFMAo0x2iAAAP",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615487778,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "6aVXrk3NxKDmtYfZAAAR": {
+      "id": "6aVXrk3NxKDmtYfZAAAR",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779615491772,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "jNOjiLuGTVxrNeMAAAAT": {
+      "id": "jNOjiLuGTVxrNeMAAAAT",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779616504949,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "vmKBWp4bFMG3uJGlAAAV": {
+      "id": "vmKBWp4bFMG3uJGlAAAV",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779616509598,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "rKjXtUtyrs1VvxoYAAAX": {
+      "id": "rKjXtUtyrs1VvxoYAAAX",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779616513638,
+      "isHost": false,
+      "groupCode": "RCB7Y8",
+      "online": false
+    },
+    "d94XutcA9nQrGggmAAAZ": {
+      "id": "d94XutcA9nQrGggmAAAZ",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779616518484,
+      "isHost": false,
+      "groupCode": "RCB7Y8",
+      "online": false
+    },
+    "1eGE6ccH7JWksgzjAAAb": {
+      "id": "1eGE6ccH7JWksgzjAAAb",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617206427,
+      "isHost": false,
+      "groupCode": "RCB7Y8",
+      "online": false
+    },
+    "nJcB8DYMEVUTvqjYAAAd": {
+      "id": "nJcB8DYMEVUTvqjYAAAd",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617212478,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "3x8AxbzBuQvprLRiAAAf": {
+      "id": "3x8AxbzBuQvprLRiAAAf",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617233278,
+      "isHost": true,
+      "groupCode": "HZCCNK",
+      "online": false
+    },
+    "z8UQlTCbABp_yTKOAAAh": {
+      "id": "z8UQlTCbABp_yTKOAAAh",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617263848,
+      "isHost": false,
+      "groupCode": "RCB7Y8",
+      "online": false
+    },
+    "ulvSnDQh3QXU5OuTAAAj": {
+      "id": "ulvSnDQh3QXU5OuTAAAj",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617269024,
+      "isHost": false,
+      "groupCode": "2TC2LQ",
+      "online": false
+    },
+    "mWjLxScurU9W5uNJAAAl": {
+      "id": "mWjLxScurU9W5uNJAAAl",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617273110,
+      "isHost": false,
+      "groupCode": "HZCCNK",
+      "online": false
+    },
+    "DwvJXoTzgu8n1VAmAAAn": {
+      "id": "DwvJXoTzgu8n1VAmAAAn",
+      "name": "Nisheeth Jain",
+      "phone": "9886444762",
+      "bloodType": "B+",
+      "lat": 0,
+      "lng": 0,
+      "lastUpdated": 1779617277073,
+      "isHost": false,
+      "groupCode": "HZCCNK",
+      "online": true
+    }
+  },
+  "messages": [
+    {
+      "id": "97858c29-281f-455d-9319-ae0b03ab28c2",
+      "groupCode": "RCB7Y8",
+      "senderName": "Nisheeth Jain",
+      "senderId": "d94XutcA9nQrGggmAAAZ",
+      "message": "🚨 EMERGENCY SOS HELP BROADCAST! 🚨\n👤 Rider: Nisheeth Jain\n🩸 Blood Group: B+\n📱 Emergency Call: 9886444762\n📍 Current GPS Coordinates: Coordinate Override not set\n⚠️ Needs immediate assistance!",
+      "timestamp": 1779616709149
+    }
+  ]
+}
